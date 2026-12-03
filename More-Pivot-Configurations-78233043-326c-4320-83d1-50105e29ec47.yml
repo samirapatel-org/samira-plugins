@@ -1,0 +1,3537 @@
+workbookId: 78233043-326c-4320-83d1-50105e29ec47
+name: More Pivot Configurations
+document:
+  schemaVersion: 1
+  elements:
+    - id: fWc_Akt0ZC
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: 23itEOQFsd
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values:
+        - 23itEOQFsd
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: One Row/Column/ Value
+      conditionalFormats:
+        - type: single
+          columnIds:
+            - inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          condition: IsNotNull
+          includeValues: true
+        - type: single
+          columnIds:
+            - inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          condition: IsNotNull
+          style:
+            backgroundColor: '#71B965'
+          includeValues: true
+        - type: single
+          columnIds:
+            - 23itEOQFsd
+          condition: IsNotNull
+          style:
+            backgroundColor: '#F28D2C'
+          includeValues: true
+        - type: single
+          columnIds:
+            - lK9Vbp9NW4
+          condition: IsNotNull
+          style:
+            backgroundColor: '#F72585'
+          includeValues: true
+      tableStyle:
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+      adhocCalcs:
+        - id: lK9Vbp9NW4
+          inColumn: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          position: above
+          value: Adobe on Almaden
+    - id: CZ6RVC07Ur
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values:
+        - e3Ld8tVI5a
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: Two Row, One Column/Value - Stepped Layout
+      tableStyle:
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+      totals:
+        totalPosition: first
+    - id: FqX_OyAbo6
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values:
+        - e3Ld8tVI5a
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: Two Row, One Column/Value - Non-Stepped Layout
+      tableStyle:
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+      axisTotals:
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+      display:
+        rowLayout: separate-columns
+    - id: Cv2G_yl5FQ
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: 0Bo5wcCXVU
+          formula: DateTrunc("day", [Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+      values:
+        - e3Ld8tVI5a
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+      name: Two Row/Column, One Value - Stepped Layout
+      tableStyle:
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+      display:
+        bodyWidths:
+          columns:
+            - columnId: PIVOT_COLUMN_ROOT_VAL-Redwood City--122
+              width: 60
+    - id: _eLiGZ9vP1
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: T5WD6H7tVv
+          formula: Sum([Long])
+      values:
+        - e3Ld8tVI5a
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+      name: Two Row/Column, One Value - Non-Stepped Layout
+      tableStyle:
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+      display:
+        rowLayout: separate-columns
+    - id: gsuHMYMvXy
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: 0Bo5wcCXVU
+          formula: DateTrunc("day", [Installation Date])
+      values:
+        - e3Ld8tVI5a
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/ID
+      name: Two Rows, Three Columns, One Value - Stepped Layout
+      tableStyle:
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+    - id: DA0Go9A-aj
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: T5WD6H7tVv
+          formula: Sum([Long])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+      values:
+        - e3Ld8tVI5a
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/ID
+      name: Two Rows, Three Columns, One Value - Non-Stepped Layout
+      tableStyle:
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+      display:
+        rowLayout: separate-columns
+    - id: yk38nk_2UX
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+          name: Sum of Dock Count
+        - id: 4nYn7u9h9B
+          formula: Count([Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: JMqZ4ix2e_
+          formula: DateTrunc("day", [Installation Date])
+          name: Day of Installation Date
+        - id: PWEVJL65Ys
+          formula: Sum([Dock Count])
+          name: Sum of Dock Count (1)
+        - id: 35rzooY4Io
+          formula: DateTrunc("day", [Installation Date])
+          name: Day of Installation Date (1)
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+      values:
+        - e3Ld8tVI5a
+        - 4nYn7u9h9B
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+      name: Two Row/Column/Value - Stepped Layout
+      tableStyle:
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+    - id: GarzqsQl0G
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: iJ4O9EjRC8
+          formula: Count([Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: 4m2IddWkXE
+          formula: DateTrunc("day", [Installation Date])
+        - id: T5WD6H7tVv
+          formula: Sum([Long])
+      values:
+        - e3Ld8tVI5a
+        - iJ4O9EjRC8
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+      name: Two Row/Column/Value - Non-Stepped Layout
+      tableStyle:
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+      display:
+        rowLayout: separate-columns
+    - id: Aru8pJMSo3
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: 23itEOQFsd
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values:
+        - 23itEOQFsd
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: One Row/Column/ Value
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+        - axisId: grand-row-total
+          visibility: hidden
+    - id: tnWY7OWrGb
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values:
+        - e3Ld8tVI5a
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: Orginal Banding
+      tableStyle:
+        banding: shown
+        bandingColor: '#eeeeee'
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+        - axisId: grand-row-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+    - id: 1skLnJ2-iK
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values:
+        - e3Ld8tVI5a
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: Example
+      tableStyle:
+        banding: shown
+        bandingColor:
+          kind: theme
+          ref: colors-destructiveFill
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+        - axisId: grand-row-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+      display:
+        rowLayout: separate-columns
+    - id: j0yEU75aPf
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: 0Bo5wcCXVU
+          formula: DateTrunc("day", [Installation Date])
+      values:
+        - e3Ld8tVI5a
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+      name: Color Banding
+      tableStyle:
+        banding: shown
+        bandingColor: '#74a1c8'
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+        - axisId: grand-row-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+    - id: jG3tNc2GaK
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: T5WD6H7tVv
+          formula: Sum([Long])
+      values:
+        - e3Ld8tVI5a
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+      name: Color Banding + Cell Background Color
+      tableStyle:
+        banding: shown
+        bandingColor:
+          kind: theme
+          ref: colors-warningFill
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+        textStyles:
+          cell:
+            backgroundColor:
+              kind: theme
+              ref: colors-baseForeground
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+        - axisId: grand-row-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+      display:
+        rowLayout: separate-columns
+    - id: SWUbTF7nOX
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: 0Bo5wcCXVU
+          formula: DateTrunc("day", [Installation Date])
+      values:
+        - e3Ld8tVI5a
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/ID
+      name: Two Rows, Three Columns, One Value - Stepped Layout
+      tableStyle:
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+        - axisId: grand-row-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+    - id: d0a5eK_Dq2
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: T5WD6H7tVv
+          formula: Sum([Long])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+      values:
+        - e3Ld8tVI5a
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/ID
+      name: Two Rows, Three Columns, One Value - Non-Stepped Layout
+      tableStyle:
+        heavyVerticalDividers: shown
+        heavyHorizontalDividers: shown
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+        - axisId: grand-row-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+      display:
+        rowLayout: separate-columns
+    - id: WvqZHWTCMn
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+          name: Sum of Dock Count
+        - id: 4nYn7u9h9B
+          formula: Count([Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: JMqZ4ix2e_
+          formula: DateTrunc("day", [Installation Date])
+          name: Day of Installation Date
+        - id: PWEVJL65Ys
+          formula: Sum([Dock Count])
+          name: Sum of Dock Count (1)
+        - id: 35rzooY4Io
+          formula: DateTrunc("day", [Installation Date])
+          name: Day of Installation Date (1)
+      values:
+        - e3Ld8tVI5a
+        - 4nYn7u9h9B
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+      name: Two Row/Column/Value - Stepped Layout
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+        - axisId: grand-row-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+    - id: vsFOxIg19m
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: e3Ld8tVI5a
+          formula: Sum([Dock Count])
+        - id: T5WD6H7tVv
+          formula: Sum([Long])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: 4m2IddWkXE
+          formula: DateTrunc("day", [Installation Date])
+      values:
+        - e3Ld8tVI5a
+        - T5WD6H7tVv
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+      name: Two Row/Column/Value - Non-Stepped Layout
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+        - axisId: grand-row-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+      display:
+        rowLayout: separate-columns
+    - id: 2AdoPcF0EJ
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: ZF1pqfhJC5
+          formula: DateTrunc("day", [Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: jNXp_RN6Zq
+          formula: Count([Id])
+        - id: 7i7e9AbrmW
+          formula: Count([City])
+        - id: abC_HsH7fZ
+          formula: Sum([Lat])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+      values: []
+      rowsBy:
+        - columnId: ZF1pqfhJC5
+      name:
+        text: Single Row
+        fontWeight: bold
+    - id: WHT5Q-wB_f
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      name: "Two Rows - Stepped Layout\_"
+    - id: yonzxC8iGp
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      name: "Two Rows - Non-Stepped Layout\_"
+      display:
+        rowLayout: separate-columns
+    - id: Y632En-1z9
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      name: "Two Rows - Non-Stepped Layout\_ - Hide Totals"
+      axisTotals:
+        - axisId: grand-row-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+      display:
+        rowLayout: separate-columns
+    - id: G2Hy-OVKfX
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+      name: Three Rows - Stepped Layout
+      axisTotals:
+        - axisId: grand-row-total
+          visibility: shown
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          visibility: shown
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: shown
+    - id: k9rW8-F4KJ
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+      name: Three Rows - Non-Stepped Layout
+      display:
+        rowLayout: separate-columns
+    - id: xbCov0R-Z5
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+      name: "Three Rows - Non-Stepped Layout\_ - Hide Totals"
+      axisTotals:
+        - axisId: grand-row-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+      display:
+        rowLayout: separate-columns
+    - id: MdpBk2OuiN
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      name:
+        text: Single Column
+        fontWeight: bold
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+    - id: d4OE1I0aI2
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      name: Two Columns
+    - id: EnnCwcAiFu
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      name: Two Columns - Hide Totals
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+      display:
+        rowLayout: separate-columns
+    - id: vv5d5PoCfe
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+      name: Three Columns
+      axisTotals:
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          visibility: shown
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: shown
+    - id: R-zdmiPmYq
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+      name: Three Columns - Hide Totals
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+    - id: D9zqY7OPbp
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: TyTl7u4NLj
+          formula: Count([Name])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+      values:
+        - TyTl7u4NLj
+      name:
+        text: Single Value
+        fontWeight: bold
+    - id: yHN-byG-3e
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: gLowQolnWZ
+          formula: Count([Name])
+        - id: WQBC2ZFzMu
+          formula: Sum([Lat])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: ztx8gyQfeR
+          formula: Count([City])
+      values:
+        - gLowQolnWZ
+        - WQBC2ZFzMu
+      name: Two Values
+    - id: 4F2ClGjMyP
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: oX8JZn3kVd
+          formula: Count([Name])
+        - id: QyKk-lwYWV
+          formula: Sum([Lat])
+        - id: voXWcOrSTo
+          formula: Sum([Long])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+      values:
+        - oX8JZn3kVd
+        - QyKk-lwYWV
+        - voXWcOrSTo
+      name: Three Values
+      display:
+        rowLayout: separate-columns
+    - id: 1V85ltx-r3
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+      axisTotals:
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          visibility: shown
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: shown
+    - id: zgkpKCAiWt
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+      axisTotals:
+        - axisId: grand-column-total
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          visibility: hidden
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          visibility: hidden
+    - id: BNe9CuqMg_
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: ZYdY5nQvBp
+          formula: Count([Name])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+      values:
+        - ZYdY5nQvBp
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+      name: One Column/Value
+    - id: O07hPcg-M_
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: 8Tnq0sxeuV
+          formula: Count([Day of Installation Date])
+        - id: zzLmr9ECiZ
+          formula: Count([Name])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: AxOHwq4yYh
+          formula: DateTrunc("day", [Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+      values:
+        - 8Tnq0sxeuV
+        - zzLmr9ECiZ
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+      name: One Column, Two Values
+    - id: CAUKnJZcZY
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: KhLCmIv58N
+          formula: Count([Name])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+      values:
+        - KhLCmIv58N
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      name: "Two Columns, One Value\_"
+    - id: xoenLSc4Gq
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: KhLCmIv58N
+          formula: Count([Name])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+      values:
+        - KhLCmIv58N
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+      name: Three Columns, One Value
+    - id: 8NsZ8E-9J0
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: Hy783daWzT
+          formula: DateTrunc("day", [Installation Date])
+        - id: B5T8h08trG
+          formula: Count([City])
+        - id: TDLnHKeIM1
+          formula: Count([Name])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+      values:
+        - B5T8h08trG
+        - TDLnHKeIM1
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+        - columnId: Hy783daWzT
+      name: Two Columns/Values
+    - id: plsJ4VxtPP
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: Hy783daWzT
+          formula: DateTrunc("day", [Installation Date])
+        - id: B5T8h08trG
+          formula: Count([City])
+        - id: TDLnHKeIM1
+          formula: Count([Name])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+      values:
+        - B5T8h08trG
+        - TDLnHKeIM1
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+        - columnId: Hy783daWzT
+      name: Two Columns/Values with values non-innermost
+      display:
+        measureShelfPosition: 1
+    - id: 2-HUzUbw3h
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: NHIkWhgUoT
+          formula: Sum([Long])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+      values:
+        - NHIkWhgUoT
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      name: One Row/Value
+      tableStyle:
+        heavyHorizontalDividers: shown
+    - id: HYE7susodl
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: q1TetpHFEf
+          formula: Sum([Lat])
+        - id: 0r3eJkRUT2
+          formula: Count([City])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+      values:
+        - q1TetpHFEf
+        - 0r3eJkRUT2
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      name: One Row, Two Values
+    - id: 0gShcswlqP
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: AxOHwq4yYh
+          formula: DateTrunc("day", [Installation Date])
+        - id: NgLmaCBqIG
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+      values:
+        - NgLmaCBqIG
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: AxOHwq4yYh
+      name: Two Rows, One Value - Stepped Layout
+      tableStyle:
+        heavyHorizontalDividers: shown
+    - id: IMFBX8ya7k
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: AxOHwq4yYh
+          formula: DateTrunc("day", [Installation Date])
+        - id: NgLmaCBqIG
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+      values:
+        - NgLmaCBqIG
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: AxOHwq4yYh
+      name: Two Rows, One Value - Non-Stepped Layout
+      tableStyle:
+        heavyHorizontalDividers: shown
+      display:
+        rowLayout: separate-columns
+    - id: qPAosKd5l-
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: cCfzegD-E_
+          formula: Count([Day of Installation Date])
+        - id: fuHrZOjNLt
+          formula: Sum([Lat])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: Hy783daWzT
+          formula: DateTrunc("day", [Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+      values:
+        - cCfzegD-E_
+        - fuHrZOjNLt
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: Two Rows, Two Values - Stepped Layout
+    - id: cLEMCVYK8Q
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: cCfzegD-E_
+          formula: Count([Day of Installation Date])
+        - id: fuHrZOjNLt
+          formula: Sum([Lat])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: Hy783daWzT
+          formula: DateTrunc("day", [Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+      values:
+        - cCfzegD-E_
+        - fuHrZOjNLt
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: Two Rows, Two Values - Non-Stepped Layout
+      display:
+        rowLayout: separate-columns
+    - id: iyyO4k60cv
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: cCfzegD-E_
+          formula: Count([Day of Installation Date])
+        - id: fuHrZOjNLt
+          formula: Sum([Lat])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: Hy783daWzT
+          formula: DateTrunc("day", [Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+      values:
+        - cCfzegD-E_
+        - fuHrZOjNLt
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: Two Rows, Two Values - Non Stepped Layout with values non-innermost
+      display:
+        stacked: stacked
+        measureShelfPosition: 1
+    - id: uZ64UE5OTa
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+      name: One Row/Column
+    - id: ghbRXOWlJV
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+      name: One Row, Two Columns
+    - id: Ws0G1C7qIc
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: AxOHwq4yYh
+          formula: DateTrunc("day", [Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+      values: []
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: AxOHwq4yYh
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+      name: Two Rows, One Columns - Stepped Layout
+    - id: PWBH-I3KBq
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: AxOHwq4yYh
+          formula: DateTrunc("day", [Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+      values: []
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: AxOHwq4yYh
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+      name: Two Rows, One Columns - Non-Stepped Layout
+      display:
+        rowLayout: separate-columns
+    - id: mcM7ftsEFJ
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: Hy783daWzT
+          formula: DateTrunc("day", [Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values: []
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+        - columnId: Hy783daWzT
+      name: Two Rows/Columns - Stepped Layout
+    - id: slIHn5dLU_
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: AxOHwq4yYh
+          formula: DateTrunc("day", [Installation Date])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+      values: []
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+        - columnId: AxOHwq4yYh
+      name: Two Rows/Columns - Non-Stepped Layout
+      display:
+        rowLayout: separate-columns
+    - id: J_fuXjbYdf
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: E0nM9cpIBV
+          formula: Sum([Dock Count])
+        - id: S4TAYF_7j6
+          formula: Sum([Lat])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values:
+        - E0nM9cpIBV
+        - S4TAYF_7j6
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      tableStyle:
+        heavyHorizontalDividers: shown
+      display:
+        stacked: stacked
+    - id: 03ypeufjeS
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: DaJSFbIpvs
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: XntnHNVdre
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: FewlJvluT5
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: SjwC5r1Zu_
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: 96LJSmyQGO
+          formula: Sum([Cost])
+        - id: 4KXTW8zQf_
+          formula: Sum([Price])
+        - id: LsKmc35F5_
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: oEy5Oo7VNw
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: 7Dy75bvut_
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: '-Or2VhYg2j'
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: D3B0run4Ri
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+        - id: 9BRVNui5Qz
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: nNJnIS7N3z
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: UTAAuKOvet
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: dJmnSbn4SC
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: Mwda4JJoZp
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: 82THckIqe6
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: fUwOqE1jke
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: _RgAQRf8_x
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: Tx4RIlnfCO
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: qAwG2rI_5H
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: UbdO3qCsCI
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: '-VVKGps92D'
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: '-nc7efB2T7'
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+        - id: 0pMBF3lCBj
+          formula: RaggedHierarchy([Store Region], [Store State], [Store City])
+      values:
+        - 96LJSmyQGO
+        - 4KXTW8zQf_
+      rowsBy:
+        - columnId: DaJSFbIpvs
+        - columnId: XntnHNVdre
+          showValuesAggregatedAt: every-parent-row
+        - columnId: FewlJvluT5
+          showValuesAggregatedAt: every-parent-row
+      columnsBy:
+        - columnId: SjwC5r1Zu_
+      tableStyle:
+        heavyHorizontalDividers: shown
+      display:
+        stacked: stacked
+    - id: kjL34c6fkI
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: DaJSFbIpvs
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: XntnHNVdre
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: FewlJvluT5
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: SjwC5r1Zu_
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: 96LJSmyQGO
+          formula: Sum([Cost])
+        - id: 4KXTW8zQf_
+          formula: Sum([Price])
+        - id: LsKmc35F5_
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: oEy5Oo7VNw
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: 7Dy75bvut_
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: '-Or2VhYg2j'
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: D3B0run4Ri
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+        - id: 9BRVNui5Qz
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: nNJnIS7N3z
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: UTAAuKOvet
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: dJmnSbn4SC
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: Mwda4JJoZp
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: 82THckIqe6
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: fUwOqE1jke
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: _RgAQRf8_x
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: Tx4RIlnfCO
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: qAwG2rI_5H
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: UbdO3qCsCI
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: '-VVKGps92D'
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: '-nc7efB2T7'
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+        - id: 0pMBF3lCBj
+          formula: RaggedHierarchy([Store Region], [Store State], [Store City])
+      values:
+        - 96LJSmyQGO
+        - 4KXTW8zQf_
+      rowsBy:
+        - columnId: DaJSFbIpvs
+        - columnId: XntnHNVdre
+          showValuesAggregatedAt: every-parent-row
+        - columnId: FewlJvluT5
+          showValuesAggregatedAt: every-parent-row
+      columnsBy:
+        - columnId: SjwC5r1Zu_
+      name: stacked with styling
+      tableStyle:
+        heavyHorizontalDividers: shown
+        textStyles:
+          header:
+            backgroundColor: '#4a9794'
+          cell:
+            backgroundColor: '#b07aa1'
+          columnHeader:
+            backgroundColor: '#f1ce63'
+          rowHeader:
+            backgroundColor: '#d4a6c9'
+      display:
+        stacked: stacked
+        measureShelfPosition: 2
+    - id: MQ-JvhguVt
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: cSGwgsaxwY
+          formula: Sum([Lat])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+      values:
+        - cSGwgsaxwY
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: This table is a reminder to test this workbook with different Theme Colors (light, dark, custom)
+      tableStyle:
+        banding: shown
+        bandingColor: '#87dc44'
+        textStyles:
+          header:
+            color: '#f6bd16'
+            backgroundColor:
+              kind: theme
+              ref: colors-accentFill
+          cell:
+            color: '#ffffff'
+            backgroundColor:
+              kind: theme
+              ref: colors-warningFill
+          columnHeader:
+            color: '#68dfc5'
+            backgroundColor: '#f72585'
+          rowHeader:
+            color: '#87dc44'
+            backgroundColor: '#6e4bd2'
+    - id: 3P2k1FYVl8
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: cSGwgsaxwY
+          formula: Sum([Lat])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+      values:
+        - cSGwgsaxwY
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/ID
+      name: workbook with theme colors and overrides
+      tableStyle:
+        banding: shown
+        bandingColor:
+          kind: theme
+          ref: colors-successFill
+        textStyles:
+          header:
+            color: '#f6bd16'
+            backgroundColor:
+              kind: theme
+              ref: colors-accentFill
+          cell:
+            color: '#ffffff'
+            backgroundColor:
+              kind: theme
+              ref: colors-warningFill
+          columnHeader:
+            color: '#68dfc5'
+            backgroundColor: '#f72585'
+          rowHeader:
+            color: '#87dc44'
+            backgroundColor: '#6e4bd2'
+      axisTotals:
+        - axisId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          cellFormats:
+            - columnId: cSGwgsaxwY
+              backgroundColor: '#9d7560'
+      totals:
+        subTotalBackgroundColor: '#4e79a7'
+        grandTotalBackgroundColor: '#b7992d'
+      display:
+        stacked: stacked
+    - id: hENIRf5fkk
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: JGunxoOCr1
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values:
+        - JGunxoOCr1
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: Table with Banding
+      tableStyle:
+        banding: shown
+        bandingColor: '#e2e2e2'
+    - id: vPCFpZ1kWh
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: uMwkEXlUhp
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values:
+        - uMwkEXlUhp
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: Extra Small
+    - id: nJ9D50UZzf
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: uMwkEXlUhp
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values:
+        - uMwkEXlUhp
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: Small
+      tableStyle:
+        cellSpacing: small
+    - id: L6YL83D6d8
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: uMwkEXlUhp
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values:
+        - uMwkEXlUhp
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: Medium
+      tableStyle:
+        cellSpacing: medium
+    - id: 7iy3UGfXiy
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - BIKES
+          - STATIONS
+      columns:
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+          formula: '[STATIONS/Name]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+          formula: '[STATIONS/City]'
+        - id: uMwkEXlUhp
+          formula: Sum([Dock Count])
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/ID
+          formula: '[STATIONS/Id]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LAT
+          formula: '[STATIONS/Lat]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/LONG
+          formula: '[STATIONS/Long]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/DOCK_COUNT
+          formula: '[STATIONS/Dock Count]'
+        - id: inode-2EJSZB4xTXezD19VfVKuQw/INSTALLATION_DATE
+          formula: '[STATIONS/Installation Date]'
+      values:
+        - uMwkEXlUhp
+      rowsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/NAME
+      columnsBy:
+        - columnId: inode-2EJSZB4xTXezD19VfVKuQw/CITY
+      name: Large
+      tableStyle:
+        cellSpacing: large
+    - id: 2rgPKpIAHW
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/ORDER_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/DATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/SKU_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/QUANTITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/COST
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRICE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_LINE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_ZIP_CODE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LATITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LONGITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUSTOMER_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_JSON
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+      values: []
+      columnsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+      name: Only columns, first collapsed
+    - id: NbQfBXEVN5
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/ORDER_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/DATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/SKU_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/QUANTITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/COST
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRICE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_LINE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_ZIP_CODE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LATITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LONGITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUSTOMER_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_JSON
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+      values: []
+      columnsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+      name: Only columns, non-first collapsed
+    - id: MEzEY5qtIb
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: Xt6UF2Cdl2
+          formula: Sum([Order Number])
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/ORDER_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/DATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/SKU_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/QUANTITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/COST
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRICE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_LINE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_ZIP_CODE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LATITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LONGITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUSTOMER_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_JSON
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+      values:
+        - Xt6UF2Cdl2
+      columnsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+      name: columns 1 value, non-first collapsed
+    - id: r_Yg07z9Qz
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: Xt6UF2Cdl2
+          formula: Sum([Order Number])
+        - id: TvM_liHjeV
+          formula: Sum([Cost])
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/ORDER_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/DATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/SKU_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/QUANTITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/COST
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRICE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_LINE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_ZIP_CODE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LATITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LONGITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUSTOMER_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_JSON
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+      values:
+        - Xt6UF2Cdl2
+        - TvM_liHjeV
+      columnsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+      name: columns >1 value, non-first collapsed
+      display:
+        rowLayout: separate-columns
+    - id: P3NY7gzZDw
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/ORDER_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/DATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/SKU_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/QUANTITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/COST
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRICE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_LINE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_ZIP_CODE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LATITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LONGITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUSTOMER_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_JSON
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+      values: []
+      rowsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+      name: only rows, first collapsed
+      display:
+        stacked: stacked
+    - id: 328khU10j1
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/ORDER_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/DATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/SKU_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/QUANTITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/COST
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRICE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_LINE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_ZIP_CODE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LATITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LONGITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUSTOMER_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_JSON
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+      values: []
+      rowsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+      name: only rows, non-first collapsed
+      display:
+        stacked: stacked
+    - id: sEpePqWYeb
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: Xt6UF2Cdl2
+          formula: Sum([Order Number])
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/ORDER_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/DATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/SKU_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/QUANTITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/COST
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRICE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_LINE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_ZIP_CODE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LATITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LONGITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUSTOMER_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_JSON
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+      values:
+        - Xt6UF2Cdl2
+      rowsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+      name: rows 1 value, non-first collapsed
+      display:
+        stacked: stacked
+    - id: ED2JgemVBA
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: Xt6UF2Cdl2
+          formula: Sum([Order Number])
+        - id: TvM_liHjeV
+          formula: Sum([Cost])
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/ORDER_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/DATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/SKU_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/QUANTITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/COST
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRICE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_LINE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_ZIP_CODE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LATITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LONGITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUSTOMER_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_JSON
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+      values:
+        - Xt6UF2Cdl2
+        - TvM_liHjeV
+      rowsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+      name: rows >1 value, non-first collapsed
+      display:
+        stacked: stacked
+    - id: N2BpJF0-_y
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: tGJHtTWZaB
+          formula: Sum([Order Number])
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/ORDER_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/DATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/SKU_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/QUANTITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/COST
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRICE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_LINE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_ZIP_CODE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LATITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LONGITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUSTOMER_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_JSON
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+      values:
+        - tGJHtTWZaB
+      rowsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+      columnsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+      name: rows and columns, first collapsed
+      display:
+        rowLayout: separate-columns
+    - id: zZgtGDmjI1
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: tGJHtTWZaB
+          formula: Sum([Order Number])
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/ORDER_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/DATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/SKU_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/QUANTITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/COST
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRICE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_LINE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_ZIP_CODE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LATITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LONGITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUSTOMER_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_JSON
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+      values:
+        - tGJHtTWZaB
+      rowsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+      columnsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+      name: rows and columns, non first collapsed
+      display:
+        rowLayout: separate-columns
+    - id: newPt8-s38
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: tGJHtTWZaB
+          formula: Sum([Order Number])
+        - id: CJwlXiMRzF
+          formula: Sum([Cost])
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/ORDER_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/DATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/SKU_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/QUANTITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRICE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_LINE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_ZIP_CODE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LATITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LONGITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUSTOMER_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_JSON
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/COST
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+      values:
+        - tGJHtTWZaB
+        - CJwlXiMRzF
+      rowsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+      columnsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+      name: rows and columns, non first collapsed with values in column shelf non-innermost
+      display:
+        rowLayout: separate-columns
+        measureShelfPosition: 2
+    - id: d4h31jIe3G
+      kind: pivot-table
+      source:
+        connectionId: be8e2dfe-9bbc-4e90-9463-1022ea866473
+        kind: warehouse-table
+        path:
+          - EXAMPLES
+          - PLUGS_ELECTRONICS
+          - PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA
+      columns:
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Type]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Family]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Region]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store State]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store City]'
+        - id: tGJHtTWZaB
+          formula: Sum([Order Number])
+        - id: CJwlXiMRzF
+          formula: Sum([Cost])
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/ORDER_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Order Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/DATE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Date]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/SKU_NUMBER
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Sku Number]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/QUANTITY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Quantity]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRICE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Price]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_LINE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Product Line]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/BRAND
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Brand]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_ZIP_CODE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Zip Code]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LATITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Latitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_LONGITUDE
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Store Longitude]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_KEY
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Key]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUSTOMER_NAME
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Customer Name]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/CUST_JSON
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cust Json]'
+        - id: inode-2xgBgFWNxeu4ZMRsHRpi2p/COST
+          formula: '[PLUGS_ELECTRONICS_HANDS_ON_LAB_DATA/Cost]'
+      values:
+        - tGJHtTWZaB
+        - CJwlXiMRzF
+      rowsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_TYPE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_FAMILY
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/PRODUCT_NAME
+      columnsBy:
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_REGION
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_STATE
+        - columnId: inode-2xgBgFWNxeu4ZMRsHRpi2p/STORE_CITY
+      name: rows and columns, non first collapsed with values in row shelf non-innermost
+      display:
+        stacked: stacked
+        measureShelfPosition: 2
+  pages:
+    - id: JaBt-0Cizo
+      name: Basic Configs
+    - id: rxNlrznqUX
+      name: Hidden Totals for Basic Configs
+    - id: YaQqFNwVRy
+      name: Single Pivot Axis
+    - id: _YpeekK2Uz
+      name: No Rows
+    - id: FYh9dABees
+      name: No Columns
+    - id: EDf6xHdbq0
+      name: No Values
+    - id: y7t8Z7PT1_
+      name: Stacked
+    - id: 4enzheMjpW
+      name: Theme Color
+    - id: FqVXobPlzD
+      name: Banding
+    - id: bjTMJqbI7W
+      name: Cell Spacing
+    - id: bSUepR0GQg
+      name: Collapsed State
+  settings:
+    theme:
+      name: Light
+  kind: workbook
+  layout: |
+    <?xml version="1.0" encoding="utf-8"?>
+    <Page type="grid" gridTemplateColumns="repeat(24, 1fr)" gridTemplateRows="auto" id="JaBt-0Cizo">
+      <Element elementId="fWc_Akt0ZC" gridColumn="1 / 25" gridRow="1 / 21"/>
+      <Element elementId="CZ6RVC07Ur" gridColumn="1 / 13" gridRow="21 / 41"/>
+      <Element elementId="FqX_OyAbo6" gridColumn="13 / 25" gridRow="21 / 41"/>
+      <Element elementId="Cv2G_yl5FQ" gridColumn="1 / 13" gridRow="41 / 61"/>
+      <Element elementId="_eLiGZ9vP1" gridColumn="13 / 25" gridRow="41 / 61"/>
+      <Element elementId="gsuHMYMvXy" gridColumn="1 / 13" gridRow="61 / 81"/>
+      <Element elementId="DA0Go9A-aj" gridColumn="13 / 25" gridRow="61 / 81"/>
+      <Element elementId="yk38nk_2UX" gridColumn="1 / 13" gridRow="81 / 101"/>
+      <Element elementId="GarzqsQl0G" gridColumn="13 / 25" gridRow="81 / 101"/>
+    </Page>
+    <Page type="grid" gridTemplateColumns="repeat(24, 1fr)" gridTemplateRows="auto" id="rxNlrznqUX">
+      <Element elementId="Aru8pJMSo3" gridColumn="1 / 25" gridRow="1 / 21"/>
+      <Element elementId="tnWY7OWrGb" gridColumn="1 / 13" gridRow="21 / 36"/>
+      <Element elementId="1skLnJ2-iK" gridColumn="13 / 25" gridRow="21 / 36"/>
+      <Element elementId="j0yEU75aPf" gridColumn="1 / 13" gridRow="36 / 50"/>
+      <Element elementId="jG3tNc2GaK" gridColumn="13 / 25" gridRow="36 / 50"/>
+      <Element elementId="SWUbTF7nOX" gridColumn="1 / 13" gridRow="56 / 76"/>
+      <Element elementId="d0a5eK_Dq2" gridColumn="13 / 25" gridRow="56 / 76"/>
+      <Element elementId="WvqZHWTCMn" gridColumn="1 / 13" gridRow="76 / 96"/>
+      <Element elementId="vsFOxIg19m" gridColumn="13 / 25" gridRow="76 / 96"/>
+    </Page>
+    <Page type="grid" gridTemplateColumns="repeat(24, 1fr)" gridTemplateRows="auto" id="YaQqFNwVRy">
+      <Element elementId="2AdoPcF0EJ" gridColumn="1 / 8" gridRow="1 / 21"/>
+      <Element elementId="WHT5Q-wB_f" gridColumn="1 / 8" gridRow="21 / 41"/>
+      <Element elementId="yonzxC8iGp" gridColumn="8 / 17" gridRow="21 / 41"/>
+      <Element elementId="Y632En-1z9" gridColumn="17 / 25" gridRow="21 / 41"/>
+      <Element elementId="G2Hy-OVKfX" gridColumn="1 / 8" gridRow="41 / 61"/>
+      <Element elementId="k9rW8-F4KJ" gridColumn="8 / 17" gridRow="41 / 61"/>
+      <Element elementId="xbCov0R-Z5" gridColumn="17 / 25" gridRow="41 / 61"/>
+      <Element elementId="MdpBk2OuiN" gridColumn="1 / 13" gridRow="61 / 70"/>
+      <Element elementId="d4OE1I0aI2" gridColumn="1 / 10" gridRow="70 / 81"/>
+      <Element elementId="EnnCwcAiFu" gridColumn="10 / 18" gridRow="70 / 81"/>
+      <Element elementId="vv5d5PoCfe" gridColumn="1 / 10" gridRow="81 / 93"/>
+      <Element elementId="R-zdmiPmYq" gridColumn="10 / 19" gridRow="81 / 93"/>
+      <Element elementId="D9zqY7OPbp" gridColumn="1 / 8" gridRow="93 / 100"/>
+      <Element elementId="yHN-byG-3e" gridColumn="8 / 17" gridRow="93 / 100"/>
+      <Element elementId="4F2ClGjMyP" gridColumn="17 / 25" gridRow="93 / 100"/>
+      <Element elementId="1V85ltx-r3" gridColumn="1 / 10" gridRow="141 / 161"/>
+      <Element elementId="zgkpKCAiWt" gridColumn="10 / 19" gridRow="141 / 161"/>
+    </Page>
+    <Page type="grid" gridTemplateColumns="repeat(24, 1fr)" gridTemplateRows="auto" id="_YpeekK2Uz">
+      <Element elementId="BNe9CuqMg_" gridColumn="1 / 10" gridRow="1 / 7"/>
+      <Element elementId="O07hPcg-M_" gridColumn="1 / 25" gridRow="7 / 16"/>
+      <Element elementId="CAUKnJZcZY" gridColumn="1 / 14" gridRow="16 / 29"/>
+      <Element elementId="xoenLSc4Gq" gridColumn="14 / 25" gridRow="16 / 29"/>
+      <Element elementId="8NsZ8E-9J0" gridColumn="1 / 25" gridRow="29 / 39"/>
+      <Element elementId="plsJ4VxtPP" gridColumn="1 / 25" gridRow="39 / 49"/>
+    </Page>
+    <Page type="grid" gridTemplateColumns="repeat(24, 1fr)" gridTemplateRows="auto" id="FYh9dABees">
+      <Element elementId="2-HUzUbw3h" gridColumn="1 / 12" gridRow="1 / 17"/>
+      <Element elementId="HYE7susodl" gridColumn="12 / 25" gridRow="1 / 17"/>
+      <Element elementId="0gShcswlqP" gridColumn="1 / 14" gridRow="17 / 33"/>
+      <Element elementId="IMFBX8ya7k" gridColumn="14 / 25" gridRow="17 / 33"/>
+      <Element elementId="qPAosKd5l-" gridColumn="1 / 14" gridRow="33 / 53"/>
+      <Element elementId="cLEMCVYK8Q" gridColumn="14 / 25" gridRow="33 / 53"/>
+      <Element elementId="iyyO4k60cv" gridColumn="1 / 14" gridRow="53 / 73"/>
+    </Page>
+    <Page type="grid" gridTemplateColumns="repeat(24, 1fr)" gridTemplateRows="auto" id="EDf6xHdbq0">
+      <Element elementId="uZ64UE5OTa" gridColumn="1 / 13" gridRow="1 / 21"/>
+      <Element elementId="ghbRXOWlJV" gridColumn="13 / 25" gridRow="1 / 21"/>
+      <Element elementId="Ws0G1C7qIc" gridColumn="1 / 13" gridRow="21 / 41"/>
+      <Element elementId="PWBH-I3KBq" gridColumn="13 / 25" gridRow="21 / 41"/>
+      <Element elementId="mcM7ftsEFJ" gridColumn="1 / 13" gridRow="41 / 61"/>
+      <Element elementId="slIHn5dLU_" gridColumn="13 / 25" gridRow="41 / 61"/>
+    </Page>
+    <Page type="grid" gridTemplateColumns="repeat(24, 1fr)" gridTemplateRows="auto" id="y7t8Z7PT1_">
+      <Element elementId="J_fuXjbYdf" gridColumn="1 / 25" gridRow="1 / 21"/>
+      <Element elementId="03ypeufjeS" gridColumn="1 / 25" gridRow="21 / 41"/>
+      <Element elementId="kjL34c6fkI" gridColumn="1 / 25" gridRow="41 / 61"/>
+    </Page>
+    <Page type="grid" gridTemplateColumns="repeat(24, 1fr)" gridTemplateRows="auto" id="4enzheMjpW">
+      <Element elementId="MQ-JvhguVt" gridColumn="1 / 25" gridRow="1 / 21"/>
+      <Element elementId="3P2k1FYVl8" gridColumn="1 / 25" gridRow="21 / 41"/>
+    </Page>
+    <Page type="grid" gridTemplateColumns="repeat(24, 1fr)" gridTemplateRows="auto" id="FqVXobPlzD">
+      <Element elementId="hENIRf5fkk" gridColumn="1 / 25" gridRow="1 / 21"/>
+    </Page>
+    <Page type="grid" gridTemplateColumns="repeat(24, 1fr)" gridTemplateRows="auto" id="bjTMJqbI7W">
+      <Element elementId="vPCFpZ1kWh" gridColumn="1 / 25" gridRow="1 / 21"/>
+      <Element elementId="nJ9D50UZzf" gridColumn="1 / 25" gridRow="21 / 41"/>
+      <Element elementId="L6YL83D6d8" gridColumn="1 / 25" gridRow="41 / 61"/>
+      <Element elementId="7iy3UGfXiy" gridColumn="1 / 25" gridRow="61 / 81"/>
+    </Page>
+    <Page type="grid" gridTemplateColumns="repeat(24, 1fr)" gridTemplateRows="auto" id="bSUepR0GQg">
+      <Element elementId="2rgPKpIAHW" gridColumn="1 / 13" gridRow="1 / 14"/>
+      <Element elementId="NbQfBXEVN5" gridColumn="13 / 24" gridRow="1 / 14"/>
+      <Element elementId="MEzEY5qtIb" gridColumn="1 / 13" gridRow="14 / 28"/>
+      <Element elementId="r_Yg07z9Qz" gridColumn="13 / 25" gridRow="14 / 28"/>
+      <Element elementId="P3NY7gzZDw" gridColumn="1 / 13" gridRow="28 / 42"/>
+      <Element elementId="328khU10j1" gridColumn="13 / 25" gridRow="28 / 42"/>
+      <Element elementId="sEpePqWYeb" gridColumn="1 / 13" gridRow="42 / 56"/>
+      <Element elementId="ED2JgemVBA" gridColumn="13 / 25" gridRow="42 / 56"/>
+      <Element elementId="N2BpJF0-_y" gridColumn="1 / 13" gridRow="56 / 70"/>
+      <Element elementId="zZgtGDmjI1" gridColumn="1 / 18" gridRow="70 / 84"/>
+      <Element elementId="newPt8-s38" gridColumn="1 / 24" gridRow="84 / 102"/>
+      <Element elementId="d4h31jIe3G" gridColumn="1 / 24" gridRow="102 / 120"/>
+    </Page>
